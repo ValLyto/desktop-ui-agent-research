@@ -1,0 +1,182 @@
+{
+  "run_directory": "C:\\Users\\<user>\\Desktop\\HP\\proto\\desktop-ui-agent-research\\results\\calc-pilot\\20261115T222958Z-t1-attach",
+  "mode": "T1 single smoke",
+  "started_at_utc": "2026-11-15T22:29:58.889500+00:00",
+  "manual_operator_input": "manual operator input not instrumented",
+  "fixture": "C:\\Users\\<user>\\Desktop\\HP\\proto\\desktop-ui-agent-research\\fixtures\\t1\\golden\\orders_t1.xlsx",
+  "fixture_sha256": "bad64456728a01c9aea8edcecde01755e8a53934b2fa6429b7b935d05717596e",
+  "libreoffice_version": "26.8.2.2",
+  "target_pid": 32444,
+  "stages_reached": [
+    "discovery",
+    "foreground acquisition",
+    "pre-run checks",
+    "workbook opened",
+    "stopped: invalid_setup"
+  ],
+  "verification_passed": false,
+  "application_reset_passed": false,
+  "status": "INVALID",
+  "window": {
+    "hwnd": 1903046,
+    "pid": 32444,
+    "title": "LibreOffice",
+    "class_name": "SALFRAME",
+    "rect": {
+      "left": -7,
+      "top": -7,
+      "right": 1543,
+      "bottom": 823,
+      "width": 1550,
+      "height": 830
+    },
+    "visible": true,
+    "maximized": true
+  },
+  "processes": [
+    {
+      "pid": 32656,
+      "parent_pid": 9024,
+      "name": "soffice.exe",
+      "executable_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+      "command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" ",
+      "version": "26.8.2.2",
+      "parent_name": "explorer.exe",
+      "parent_path": "C:\\WINDOWS\\Explorer.EXE",
+      "parent_command_line": "C:\\WINDOWS\\Explorer.EXE"
+    },
+    {
+      "pid": 32444,
+      "parent_pid": 32656,
+      "name": "soffice.bin",
+      "executable_path": "C:\\Program Files\\LibreOffice\\program\\soffice.bin",
+      "command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" \"-env:OOO_CWD=2C:\\\\Program Files\\\\LibreOffice\\\\program\"",
+      "version": "26.8.2.2",
+      "parent_name": "soffice.exe",
+      "parent_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+      "parent_command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" "
+    }
+  ],
+  "foreground_acquisition": {
+    "attempt": 1,
+    "target_hwnd": 1903046,
+    "target_pid": 32444,
+    "set_foreground_called": false,
+    "set_foreground_result": false,
+    "attach_thread_input_attempted": false,
+    "attach_thread_input_result": false,
+    "attached_set_foreground_result": false,
+    "foreground": {
+      "foreground_hwnd": 1903046,
+      "foreground_pid": 32444,
+      "foreground_title": "LibreOffice"
+    },
+    "acquired": true
+  },
+  "precheck": {
+    "target": {
+      "window": {
+        "hwnd": 1903046,
+        "pid": 32444,
+        "title": "LibreOffice",
+        "class_name": "SALFRAME",
+        "rect": {
+          "left": -7,
+          "top": -7,
+          "right": 1543,
+          "bottom": 823,
+          "width": 1550,
+          "height": 830
+        },
+        "visible": true,
+        "maximized": true
+      },
+      "process": {
+        "pid": 32444,
+        "parent_pid": 32656,
+        "name": "soffice.bin",
+        "executable_path": "C:\\Program Files\\LibreOffice\\program\\soffice.bin",
+        "command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" \"-env:OOO_CWD=2C:\\\\Program Files\\\\LibreOffice\\\\program\"",
+        "version": "26.8.2.2",
+        "parent_name": "soffice.exe",
+        "parent_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+        "parent_command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" "
+      },
+      "processes": [
+        {
+          "pid": 32656,
+          "parent_pid": 9024,
+          "name": "soffice.exe",
+          "executable_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+          "command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" ",
+          "version": "26.8.2.2",
+          "parent_name": "explorer.exe",
+          "parent_path": "C:\\WINDOWS\\Explorer.EXE",
+          "parent_command_line": "C:\\WINDOWS\\Explorer.EXE"
+        },
+        {
+          "pid": 32444,
+          "parent_pid": 32656,
+          "name": "soffice.bin",
+          "executable_path": "C:\\Program Files\\LibreOffice\\program\\soffice.bin",
+          "command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" \"-env:OOO_CWD=2C:\\\\Program Files\\\\LibreOffice\\\\program\"",
+          "version": "26.8.2.2",
+          "parent_name": "soffice.exe",
+          "parent_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+          "parent_command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" "
+        }
+      ],
+      "windows": [
+        {
+          "hwnd": 1903046,
+          "pid": 32444,
+          "title": "LibreOffice",
+          "class_name": "SALFRAME",
+          "rect": {
+            "left": -7,
+            "top": -7,
+            "right": 1543,
+            "bottom": 823,
+            "width": 1550,
+            "height": 830
+          },
+          "visible": true,
+          "maximized": true
+        }
+      ],
+      "root_pid": 32656,
+      "version": "26.8.2.2",
+      "foreground_hwnd": 1903046
+    },
+    "maximized": true,
+    "foreground_target": true,
+    "visible": true,
+    "secondary_windows": [],
+    "document_title_indicators": [],
+    "start_center_appearance": "recorded from screenshot only; not programmatically verified",
+    "recent_documents_count": null,
+    "recent_documents_note": "not machine-readable by this harness; see screenshot",
+    "checks": {
+      "one_process_tree": true,
+      "visible_target": true,
+      "maximized": true,
+      "no_modal_or_secondary_window": true,
+      "no_document_open": true
+    }
+  },
+  "format_dialog": {
+    "appeared": true,
+    "hwnd": 1379148,
+    "title": "",
+    "body_text": "",
+    "buttons": []
+  },
+  "failure_classification": "HARNESS FAILURE",
+  "failure_category": "invalid_setup",
+  "failure": "PilotFailure: UI Automation did not provide the dialog title, body text, and button list.",
+  "duration_seconds": 19.091,
+  "completed_at_utc": "2026-11-15T22:30:17.981251+00:00",
+  "fixture_sha256_after": "bad64456728a01c9aea8edcecde01755e8a53934b2fa6429b7b935d05717596e",
+  "fixture_unchanged": true,
+  "log_file": "C:\\Users\\<user>\\Desktop\\HP\\proto\\desktop-ui-agent-research\\results\\calc-pilot\\20261115T222958Z-t1-attach\\actions.jsonl"
+}

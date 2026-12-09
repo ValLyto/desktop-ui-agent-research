@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "input_csv": "C:\\Users\\<user>\\Desktop\\HP\\proto\\desktop-ui-agent-research\\results\\calc-csv-import\\20261104T140837Z-7530cdbc\\input.csv",
+  "saved_xlsx": "C:\\Users\\<user>\\Desktop\\HP\\proto\\desktop-ui-agent-research\\results\\calc-csv-import\\20261104T140837Z-7530cdbc\\result.xlsx",
+  "expected_rows": 4,
+  "actual_rows": 4,
+  "expected": [
+    [
+      "Record",
+      "Region",
+      "Description",
+      "Units"
+    ],
+    [
+      "R-1001",
+      "North",
+      "Cable, USB-C",
+      "4"
+    ],
+    [
+      "R-1002",
+      "West",
+      "Tea \"Earl Grey\"",
+      "2"
+    ],
+    [
+      "R-1003",
+      "South",
+      "Printer paper",
+      "3"
+    ]
+  ],
+  "actual": [
+    [
+      "Record",
+      "Region",
+      "Description",
+      "Units"
+    ],
+    [
+      "R-1001",
+      "North",
+      "Cable, USB-C",
+      "4"
+    ],
+    [
+      "R-1002",
+      "West",
+      "Tea \"Earl Grey\"",
+      "2"
+    ],
+    [
+      "R-1003",
+      "South",
+      "Printer paper",
+      "3"
+    ]
+  ]
+}

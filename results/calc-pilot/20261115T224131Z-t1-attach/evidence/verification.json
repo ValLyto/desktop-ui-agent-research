@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "checker": "openpyxl",
+  "sheet_name": "orders",
+  "sheet_names": [
+    "orders"
+  ],
+  "d2": 7,
+  "d2_type": "int",
+  "other_cells_match_golden": true,
+  "golden_matrix": [
+    [
+      "Record",
+      "Region",
+      "Description",
+      "Units"
+    ],
+    [
+      "R-1001",
+      "North",
+      "Cable",
+      4
+    ],
+    [
+      "R-1002",
+      "West",
+      "Tea",
+      2
+    ],
+    [
+      "R-1003",
+      "South",
+      "Paper",
+      3
+    ]
+  ],
+  "actual_matrix": [
+    [
+      "Record",
+      "Region",
+      "Description",
+      "Units"
+    ],
+    [
+      "R-1001",
+      "North",
+      "Cable",
+      7
+    ],
+    [
+      "R-1002",
+      "West",
+      "Tea",
+      2
+    ],
+    [
+      "R-1003",
+      "South",
+      "Paper",
+      3
+    ]
+  ]
+}
