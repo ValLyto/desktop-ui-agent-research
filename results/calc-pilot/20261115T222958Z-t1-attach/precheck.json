@@ -1,0 +1,91 @@
+{
+  "target": {
+    "window": {
+      "hwnd": 1903046,
+      "pid": 32444,
+      "title": "LibreOffice",
+      "class_name": "SALFRAME",
+      "rect": {
+        "left": -7,
+        "top": -7,
+        "right": 1543,
+        "bottom": 823,
+        "width": 1550,
+        "height": 830
+      },
+      "visible": true,
+      "maximized": true
+    },
+    "process": {
+      "pid": 32444,
+      "parent_pid": 32656,
+      "name": "soffice.bin",
+      "executable_path": "C:\\Program Files\\LibreOffice\\program\\soffice.bin",
+      "command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" \"-env:OOO_CWD=2C:\\\\Program Files\\\\LibreOffice\\\\program\"",
+      "version": "26.8.2.2",
+      "parent_name": "soffice.exe",
+      "parent_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+      "parent_command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" "
+    },
+    "processes": [
+      {
+        "pid": 32656,
+        "parent_pid": 9024,
+        "name": "soffice.exe",
+        "executable_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+        "command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" ",
+        "version": "26.8.2.2",
+        "parent_name": "explorer.exe",
+        "parent_path": "C:\\WINDOWS\\Explorer.EXE",
+        "parent_command_line": "C:\\WINDOWS\\Explorer.EXE"
+      },
+      {
+        "pid": 32444,
+        "parent_pid": 32656,
+        "name": "soffice.bin",
+        "executable_path": "C:\\Program Files\\LibreOffice\\program\\soffice.bin",
+        "command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" \"-env:OOO_CWD=2C:\\\\Program Files\\\\LibreOffice\\\\program\"",
+        "version": "26.8.2.2",
+        "parent_name": "soffice.exe",
+        "parent_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+        "parent_command_line": "\"C:\\Program Files\\LibreOffice\\program\\soffice.exe\" "
+      }
+    ],
+    "windows": [
+      {
+        "hwnd": 1903046,
+        "pid": 32444,
+        "title": "LibreOffice",
+        "class_name": "SALFRAME",
+        "rect": {
+          "left": -7,
+          "top": -7,
+          "right": 1543,
+          "bottom": 823,
+          "width": 1550,
+          "height": 830
+        },
+        "visible": true,
+        "maximized": true
+      }
+    ],
+    "root_pid": 32656,
+    "version": "26.8.2.2",
+    "foreground_hwnd": 1903046
+  },
+  "maximized": true,
+  "foreground_target": true,
+  "visible": true,
+  "secondary_windows": [],
+  "document_title_indicators": [],
+  "start_center_appearance": "recorded from screenshot only; not programmatically verified",
+  "recent_documents_count": null,
+  "recent_documents_note": "not machine-readable by this harness; see screenshot",
+  "checks": {
+    "one_process_tree": true,
+    "visible_target": true,
+    "maximized": true,
+    "no_modal_or_secondary_window": true,
+    "no_document_open": true
+  }
+}
